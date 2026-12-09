@@ -10,6 +10,7 @@
             <a href="{{ route('offers.create') }}">Publicar oferta</a>
             <a href="{{ url('/recruitment') }}">Reclutamiento y selección</a>
             <a class="shared-navbar__btn" href="https://app.encontretrabajo.cl/register">Crear cuenta</a>
+            <a class="shared-navbar__btn shared-navbar__btn--ghost" href="https://app.encontretrabajo.cl/">Iniciar sesión</a>
             <a class="shared-navbar__btn shared-navbar__btn--google" href="{{ route('google.redirect') }}">
                 <i class="fa fa-google" aria-hidden="true"></i> Continuar con Google
             </a>

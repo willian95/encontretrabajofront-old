@@ -59,7 +59,7 @@
                             <div class="job-detail__description">{!! $offer->description !!}</div>
 
                             <div class="mt-4">
-                                <a href="{{ 'https://app.encontretrabajo.cl/offers/detail/'.$offer->slug }}" class="btn btn-primary">Postular</a>
+                                <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#applyAccessModal">Postular</button>
                                 <a href="{{ url('/jobs') }}" class="btn btn-outline-secondary ml-2">Volver a ofertas</a>
                             </div>
                         </div>
@@ -72,4 +72,27 @@
             </div>
         </div>
     </main>
+    <div class="modal fade" id="applyAccessModal" tabindex="-1" role="dialog" aria-labelledby="applyAccessTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="applyAccessTitle">Accede para postular</h2>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+                </div>
+                <div class="modal-body p-0">
+                    <iframe title="Iniciar sesión o registrarse" data-src="{{ 'https://app.encontretrabajo.cl/apply-access/'.rawurlencode($offer->slug) }}" style="border:0;width:100%;height:560px;display:block"></iframe>
+                </div>
+                <div class="modal-footer"><a href="{{ 'https://app.encontretrabajo.cl/offers/detail/'.$offer->slug }}">Abrir acceso en otra página</a></div>
+            </div>
+        </div>
+    </div>
 @endsection
+
+@push('scripts')
+<script>
+    $('#applyAccessModal').on('show.bs.modal', function () {
+        var frame = this.querySelector('iframe');
+        if (!frame.src) frame.src = frame.dataset.src;
+    });
+</script>
+@endpush
