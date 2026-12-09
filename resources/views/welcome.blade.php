@@ -145,7 +145,7 @@
                         <article class="welcome-modern__plan welcome-modern__plan--featured">
                             <span class="welcome-modern__plan-badge">Más solicitado</span>
                             <h3>Destacado</h3>
-                            <div class="welcome-modern__price">$9.990</div>
+                            <div class="welcome-modern__price">$7.990</div>
                             <p class="welcome-modern__plan-meta">por publicación</p>
                             <p class="welcome-modern__plan-copy">Pensado para empresas que necesitan mayor alcance y más postulaciones calificadas.</p>
                             <ul>
