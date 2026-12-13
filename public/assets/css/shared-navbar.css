@@ -36,7 +36,13 @@
     align-items: center;
     justify-content: flex-end;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 12px;
+}
+
+.shared-navbar__actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 .shared-navbar__menu a {
@@ -56,7 +62,8 @@
     align-items: center;
     justify-content: center;
     min-height: 46px;
-    padding: 0 20px;
+    padding: 0 14px;
+    white-space: nowrap;
     border-radius: 999px;
     background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
     color: #ffffff !important;
@@ -99,7 +106,7 @@
     color: #991b1b;
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1199px) {
     .shared-navbar__container {
         padding: 14px 0;
         align-items: flex-start;
@@ -118,6 +125,11 @@
     }
 
     .shared-navbar__menu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .shared-navbar__actions {
         flex-direction: column;
         align-items: stretch;
     }
